@@ -13,7 +13,10 @@ The application calculates the total amount of fuel required for the trip, the t
 
 * Select the trip distance using a `Slider`
 * Change fuel consumption using `+` and `-` buttons
-* Select the fuel price using a `Slider`
+* Select the fuel price using a
+
+
+ `Slider`
 * Change the number of people using `+` and `-` buttons
 * Calculate the trip cost
 * Display the estimated cost per person on a separate result screen
@@ -113,3 +116,7 @@ Run the application:
 ```bash
 flutter run
 ```
+## DEMO
+
+https://github.com/user-attachments/assets/b5035c68-454a-4909-9a1c-239ab18f356d
+
